@@ -39,7 +39,7 @@ Kantin AR adalah aplikasi augmented reality untuk melihat model 3D kantin dua la
 
 ## Kredit
 
-- Model dan asset 3D kantin: **Rifaldi Abyansyah**.
+- Model dan asset 3D kantin: **[Rifaldi Abyansyah](https://github.com/Sifalrei)**
 
 ## Mengunggah perubahan
 
