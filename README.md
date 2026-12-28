@@ -41,18 +41,3 @@ Kantin AR adalah aplikasi augmented reality untuk melihat model 3D kantin dua la
 
 - Model dan asset 3D kantin: **[Rifaldi Abyansyah](https://github.com/Sifalrei)**
 
-## Mengunggah perubahan
-
-Repository GitHub ini masih kosong. Repository lokal pada folder project ini sudah diinisialisasi dengan branch `main` dan remote `origin` mengarah ke URL GitHub di atas. Dari PowerShell, jalankan perintah berikut di folder project. Periksa daftar file sebelum commit untuk memastikan file lokal dan konfigurasi rahasia tidak ikut terunggah.
-
-```powershell
-git remote -v
-git status --short
-git check-ignore -v Assets/Resources/VuforiaConfiguration.asset Packages/com.ptc.vuforia.engine-11.4.4.tgz
-git add .
-git status --short
-git commit -m "Add Kantin AR Unity project"
-git push -u origin main
-```
-
-`git status --short` menampilkan perubahan yang akan di-commit; pastikan daftar tersebut tidak memuat file key atau file hasil generate Unity. `git check-ignore` memastikan konfigurasi Vuforia dan paket lokal dikecualikan. Untuk menyiapkan salinan project lain yang belum memiliki Git, jalankan `git init -b main` dan tambahkan remote `origin` sebelum langkah di atas.
